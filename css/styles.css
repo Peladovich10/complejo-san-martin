@@ -26,7 +26,7 @@
 
 /* Base e imagenes fluidas */
 body {
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-family: "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   background-color: var(--color-bg);
   color: var(--color-text);
